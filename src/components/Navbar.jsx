@@ -15,6 +15,7 @@ export default function Navbar() {
   const navLinks = [
     { label: 'Accueil', href: '#hero' },
     { label: 'Destinations', href: '#destinations' },
+    { label: 'Quiz', href: '#quiz' },
     { label: 'À propos', href: '#about' },
     { label: 'Contact', href: '#contact' },
   ]

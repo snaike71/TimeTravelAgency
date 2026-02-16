@@ -4,6 +4,7 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Destinations from './components/Destinations'
 import About from './components/About'
+import Quiz from './components/Quiz'
 import Chatbot from './components/Chatbot'
 import BookingForm from './components/BookingForm'
 import Footer from './components/Footer'
@@ -16,6 +17,7 @@ export default function App() {
       <Navbar />
       <Hero />
       <Destinations onBook={setBookingDest} />
+      <Quiz onBook={setBookingDest} />
       <About />
       <Footer />
       <Chatbot />
